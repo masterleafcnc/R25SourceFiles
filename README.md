@@ -1,37 +1,34 @@
-# 1.02+ XML files
-Due to the amount of time and effort I’ve invested in R25, I’m asking that other patches do not use or incorporate my work for the next few months. I’d like the focus to remain on 1.02+ during this period.
-In the future, I’m open to sharing, but I want to avoid situations where my work is reused immediately after release. Given the level of investment involved, I believe this is a reasonable request.
-
-This cannot be compiled as a standalone mod as it does not contain all of the 1.02+ files, only the ones I have modified or added over the years.
+# 1.02+ Source Code
+These mod files cannot be compiled as a standalone mod as it does not contain all of the files, only the ones I have modified or added over the years.
 
 <p align="center">
   <img src="./CommunityPatch/images/R25.png" style="width: 50%;" alt="R25">
 </p>
 
-R25n (Latest Version)
-* 
-# General Changes
-* 
-* 1.02+ R25 is now available as a patch, meaning the Campaign, Global Conquest, and custom maps are now all compatible with it. 
+# R25n Changelog
+
+## General Changes
+
+* **1.02+ R25 is now available as a patch**, meaning the Campaign, Global Conquest, and custom maps are now all compatible with it. 
 * Fixed a bug that prevented structures from being placed on terrain where a structure had recently been destroyed.
 * Fixed an issue that caused the Stasis Shield to ignore garrisoned Hammerhead infantry.
 * Improved the fix for the Avatar commandeering technology exploit, preventing multiple Avatars from commandeering the same unit.
 * Adjusted the GDI Refinery's geometry to prevent Harvesters from getting stuck inside it.
 * Fixed an issue that caused units inside Stasis Shields to be affected by Phase Field when caught within its radius.
-* Fixed the Scrin “Beacon Placed” sound so that it now plays the correct audio.
+* <strike>Fixed the Scrin “Beacon Placed” sound so that it now plays the correct audio.</strike>
 * Fixed a bug that caused drop pods to be unaffected by the Stasis Shield.
 * Increased the number of repair drones at Battlebases from 3 to 4.
 
-# Skirmish AI Changes
-* 
-## Campaign
+## Skirmish AI Changes
+
+### Campaign
 
 * Fully adapted/fixed campaign maps will follow (with map specific fixes).
 * Revamp entire General AI behaviour from scratch with compatibility for 1.02+.
 * Fix and improve incomplete/incorrect Attack states (Proactive, Reactive & Context Specific).
 * Scale Easy, Medium & Hard to a more suitable consistency.
-* 
-## Skirmish
+
+### Skirmish
 
 * Recreated Skirmish AI logic from scratch to comply with 1.01/1.02/1.02+ economy changes.
 * Improved Personality types with distinct behaviours for each.
@@ -48,7 +45,7 @@ R25n (Latest Version)
 * AI now garrisons Epic units if idle/free infantry are available.
 * AI will make more frequent use of Support Powers.
 
-## Global Conquest
+### Global Conquest
 
 * Global Conquest Support for all supported EA maps in 1.02+ has been implemented.
 * Special thanks to Desolator Trooper for Global Conquest building map placements.
