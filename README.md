@@ -8,6 +8,52 @@ This cannot be compiled as a standalone mod as it does not contain all of the 1.
   <img src="./CommunityPatch/images/R25.png" style="width: 50%;" alt="R25">
 </p>
 
+R25n (Latest Version)
+* 
+# General Changes
+* 
+* 1.02+ R25 is now available as a patch, meaning the Campaign, Global Conquest, and custom maps are now all compatible with it. 
+* Fixed a bug that prevented structures from being placed on terrain where a structure had recently been destroyed.
+* Fixed an issue that caused the Stasis Shield to ignore garrisoned Hammerhead infantry.
+* Improved the fix for the Avatar commandeering technology exploit, preventing multiple Avatars from commandeering the same unit.
+* Adjusted the GDI Refinery's geometry to prevent Harvesters from getting stuck inside it.
+* Fixed an issue that caused units inside Stasis Shields to be affected by Phase Field when caught within its radius.
+* Fixed the Scrin “Beacon Placed” sound so that it now plays the correct audio.
+* Fixed a bug that caused drop pods to be unaffected by the Stasis Shield.
+* Increased the number of repair drones at Battlebases from 3 to 4.
+
+# Skirmish AI Changes
+* 
+## Campaign
+
+* Fully adapted/fixed campaign maps will follow (with map specific fixes).
+* Revamp entire General AI behaviour from scratch with compatibility for 1.02+.
+* Fix and improve incomplete/incorrect Attack states (Proactive, Reactive & Context Specific).
+* Scale Easy, Medium & Hard to a more suitable consistency.
+* 
+## Skirmish
+
+* Recreated Skirmish AI logic from scratch to comply with 1.01/1.02/1.02+ economy changes.
+* Improved Personality types with distinct behaviours for each.
+* Medium & Hard now have proper scaling in difficulty in relation to Easy and Brutal.
+* Brutal retains base game 200% resource modifier.
+* Fixed incorrect unit listings, target types for prioritized targets (Engineers, Commandos, Bridges, Husks, Garrisons) for sub factions.
+* Improved Budget management definitions.
+* Fixed an issue where the AI would crash the game if it made Steel Talons Heavy Harvesters.
+* Fixed an issue where reload/dock based aircraft would formation move for some states instead of moving at native speed.
+* Fixed cases whereby Opening Moves would request to build units that are not available at certain tech levels.
+* Fixed cases whereby certain subfactions would request to build unit(s) in their Opening Moves and Unit Preferences that they do not have access to or do not exist/were cut from the game during development.
+* Unit Preferences have been redesigned to be dynamic depending on specific battlefield/match conditions.
+* Improved reactivity based on personality type and match conditions.
+* AI now garrisons Epic units if idle/free infantry are available.
+* AI will make more frequent use of Support Powers.
+
+## Global Conquest
+
+* Global Conquest Support for all supported EA maps in 1.02+ has been implemented.
+* Special thanks to Desolator Trooper for Global Conquest building map placements.
+
+
 # R25i Changelog
 
 * Fixed an issue causing the Zone Shatterers’ Overload Beam to be cancelled if the unit was destroyed at the same time as firing. [Video Link](https://youtu.be/ebnZMcJlfaE)
