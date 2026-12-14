@@ -1612,8 +1612,6 @@
 	</EventList>
 
 	<EventList Name="BlackHandMilitantRocketFunctions_R24" Inherit="HordeMemberFunctions_R24">
-		<EventHandler EventName="OnUser2"	ScriptFunctionName="DispatchEventToGarrisonLeader" DebugSingleStep="false"/>
-		<EventHandler EventName="OnInsideGarrisonEnd"	ScriptFunctionName="RemoveInsideGarrisonStateOnLeader" DebugSingleStep="false"/>
 	</EventList>
 
 	<EventList Name="CombatEngineerFunctions_R24" Inherit="BaseScriptFunctions">
