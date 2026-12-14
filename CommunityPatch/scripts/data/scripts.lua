@@ -163,13 +163,14 @@ function flushPlayerTeams()
     collectgarbage()
 end
 
-flushPlayerTeams()
-
 harvesterData = {}
 crystalData = {}
 unitsReversing = {}
 squadTables = {}
 squadMemberTable = {}
+sonicEmitterTable = {}
+
+flushPlayerTeams()
 
 TURN_TRIGGER_COUNT = 2 -- number of turn triggers before checking if unit is bugging
 NO_COLLISION_DURATION = 4 -- seconds to disable collision on a bugged unit during fix
@@ -3270,8 +3271,6 @@ function MakeBannerSelectable(self)
 end
 
 -- ############################# R25 Sonic bug fix  ###################################
-
-sonicEmitterTable = {}
 
 function GetSonicEmitterAttributes(self)
 
