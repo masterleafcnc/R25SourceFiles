@@ -306,11 +306,13 @@ MAX_FRAMES_BEING_HARVESTED_NOD = 40 -- 15 frames is 1s (1.7s harvest action time
 
 -- Example of ObjectDescription() output: 'Object 3525 [(0,0)DCB85878, owned by player 3 (cgf123)]'
 function getObjectId(x) 
-	return strsub(ObjectDescription(x),strfind(ObjectDescription(x),'t')+2,strfind(ObjectDescription(x),'%[')-2) -- Object id
+	local desc = ObjectDescription(x)
+	return strsub(desc, strfind(desc, 't') + 2, strfind(desc, '%[') - 2) -- Object id
 end
 
 function getObjectName(x)
-	return strsub(ObjectTemplateName(x),strfind(ObjectTemplateName(x),'%}')+1)
+	local name = ObjectTemplateName(x)
+	return strsub(name, strfind(name, '%}') + 1)
 end
 
 function NoOp(self, source)
